@@ -1,0 +1,15 @@
+{
+  "build": "rhab-bff36e",
+  "stack": [
+    "rust",
+    "javascript",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 890,
+  "rev": "m36x-cb4a"
+}
